@@ -1,0 +1,202 @@
+student_id,admission_no,first_name,last_name,gender,date_of_birth,age,email,phone_number,address,department,program,level,semester,registration_date,academic_year,fee_status,registration_status
+ST1001,ADM20260001,Joseph,Bangura,Female,2004-04-12,22,joseph.bangura1@student.edu,+23275108603,Bo,Data Science,data science,Year 3,Semester 1,2026-06-01,2025/2026,Unpaid,Complete
+ST1002,ADM20260002,Umaru,Bangura,Male,2006-06-14,20,umaru.bangura2@student.edu,+23279478454,Freetown,Mathematics,Computer Science,Year 3,Semester 2,2026-02-26,2025/2026,Unpaid,Pending
+ST1003,ADM20260003,Samuel,Mansaray,Female,2005-10-15,21,samuel.mansaray3@student.edu,+23276708456,Makeni,Data Science,Computer Science,Year 2,Semester 1,2026-01-24,2025/2026,Unpaid,Complete
+ST1004,ADM20260004,Hina,Turay,Female,2010-10-08,16,hina.turay4@student.edu,+23271728977,Kenema,Mathematics,data science,Year 2,Semester 1,2026-05-22,2025/2026,Unpaid,Pending
+ST1005,ADM20260005,Aminata,Sesay,Male,2004-10-11,22,aminata.sesay5@student.edu,+23274823498,Makeni,Data Science,Computer Science,Year 1,Semester 2,2026-03-13,2025/2026,Unpaid,Pending
+ST1006,ADM20260006,Mary,Turay,Male,2007-12-26,19,,+23275479144,Freetown,Mathematics,Computer Science,Year 3,Semester 1,2026-02-11,2025/2026,Unpaid,Pending
+ST1007,ADM20260007,Ibrahim,Sankoh,Female,2006-06-18,20,ibrahim.sankoh7@student.edu,+23271938483,Bo,Data Science,Statistics,Year 2,Semester 2,2026-01-17,2025/2026,Paid,Pending
+ST1008,ADM20260008,Fatmata,Kallon,Female,2008-06-08,18,fatmata.kallon8@student.edu,+23273396987,Makeni,Data Science,Computer Science,Year 3,Semester 2,2026-05-30,2025/2026,Unpaid,Pending
+ST1009,ADM20260009,Hina,Sesay,Female,2005-07-20,21,hina.sesay9@student.edu,+23272525206,Freetown,Data Science,computer science,Year 3,Semester 1,,2025/2026,Unpaid,Complete
+ST1010,ADM20260010,Kadiatu,Conteh,Female,2010-09-06,16,kadiatu.conteh10@student.edu,+23279877065,Makeni,Mathematics,Data Science,Year 3,Semester 1,2026-06-24,2025/2026,Unpaid,Pending
+ST1011,ADM20260011,John,Koroma,Male,2008-11-15,18,john.koroma11@student.edu,+23278612220,Freetown,Mathematics,Statistics,Year 3,Semester 1,2026-05-10,2025/2026,Paid,Pending
+ST1012,ADM20260012,Hawa,Sankoh,Male,2010-10-30,16,hawa.sankoh12@student.edu,+23273564217,Makeni,Data Science,Data Science,Year 3,Semester 2,2026-05-06,2025/2026,Paid,Complete
+ST1013,ADM20260013,Musa,Turay,Male,2007-06-13,19,musa.turay13@student.edu,+23271971823,Bo,Mathematics,Data Science,Year 1,Semester 2,2026-01-18,2025/2026,Paid,Complete
+ST1014,ADM20260014,Joseph,Kallon,Male,2010-03-01,16,joseph.kallon14@student.edu,+23275446912,Kenema,Data Science,Computer Science,Year 3,Semester 2,2026-04-13,2025/2026,Unpaid,Pending
+ST1015,ADM20260015,Musa,Sankoh,Male,2009-01-23,17,musa.sankoh15@student.edu,+23275159166,Bo,Data Science,Statistics,Year 1,Semester 1,2026-05-31,2025/2026,Paid,Complete
+ST1016,ADM20260016,John,Mansaray,Male,2006-07-26,20,john.mansaray16@student.edu,+23271527021,Makeni,Data Science,Computer Science,Year 2,Semester 2,2026-02-24,2025/2026,Paid,Pending
+ST1017,ADM20260017,Fatmata,Kallon,Male,2008-07-25,18,fatmata.kallon17@student.edu,+23272582524,Freetown,Mathematics,Information Systems,Year 2,Semester 2,2026-04-16,2025/2026,Unpaid,Complete
+ST1018,ADM20260018,Joseph,Bangura,Female,2004-09-05,22,joseph.bangura18@student.edu,+23276692553,Freetown,Data Science,Computer Science,Year 1,Semester 2,2026-02-05,2025/2026,Unpaid,Complete
+ST1019,ADM20260019,Ibrahim,Kallon,Male,2006-10-20,20,,+23278434500,Freetown,Data Science,Data Science,Year 1,Semester 1,2026-02-12,2025/2026,Unpaid,Pending
+ST1020,ADM20260020,Francis,Sesay,Male,2008-06-30,18,francis.sesay20@student.edu,+23273762152,Kenema,Data Science,Information Systems,Year 2,Semester 2,2026-03-15,2025/2026,Unpaid,Pending
+ST1021,ADM20260021,Mary,Sesay,Male,2007-04-30,19,mary.sesay21@student.edu,+23271981186,Freetown,Mathematics,Statistics,Year 1,Semester 1,2026-05-30,2025/2026,Unpaid,Complete
+ST1022,ADM20260022,Umaru,Sankoh,Male,2004-11-24,22,umaru.sankoh22@student.edu,+23272149597,Freetown,Mathematics,Computer Science,Year 2,Semester 1,,2025/2026,Paid,Complete
+ST1023,ADM20260023,Aminata,Bangura,Female,2008-09-13,18,aminata.bangura23@student.edu,+23275374922,Bo,Mathematics,Statistics,Year 1,Semester 2,2026-04-12,2025/2026,Paid,Pending
+ST1024,ADM20260024,Francis,Turay,Male,2004-10-24,22,francis.turay24@student.edu,+23278688755,Freetown,Data Science,Computer Science,Year 3,Semester 2,2026-02-03,2025/2026,Unpaid,Complete
+ST1025,ADM20260025,Musa,Sesay,Female,2008-02-22,18,musa.sesay25@student.edu,+23273646552,Kenema,Mathematics,Statistics,Year 3,Semester 1,2026-06-20,2025/2026,Unpaid,Complete
+ST1026,ADM20260026,Musa,Kamara,Male,2006-12-19,20,musa.kamara26@student.edu,+23272795765,Bo,Computing,Statistics,Year 3,Semester 1,2026-03-29,2025/2026,Paid,Pending
+ST1027,ADM20260027,Abdul,Kallon,Male,2006-10-25,20,abdul.kallon27@student.edu,+23272548511,Kenema,Computing,Data Science,Year 1,Semester 2,2026-02-03,2025/2026,Unpaid,Complete
+ST1028,ADM20260028,Mariama,Kallon,Female,2010-03-09,16,mariama.kallon28@student.edu,+23271162230,Freetown,Data Science,Computer Science,Year 3,Semester 1,2026-04-05,2025/2026,Paid,Pending
+ST1029,ADM20260029,Mary,Mansaray,Female,2007-06-16,19,mary.mansaray29@student.edu,+23271669324,Makeni,Data Science,Computer Science,Year 3,Semester 1,2026-04-01,2025/2026,Unpaid,Complete
+ST1030,ADM20260030,Musa,Sesay,Male,2005-10-27,21,musa.sesay30@student.edu,+23277917152,Freetown,Data Science,Statistics,Year 2,Semester 1,2026-03-10,2025/2026,Paid,Complete
+ST1031,ADM20260031,Kadiatu,Mansaray,Male,2009-04-11,17,kadiatu.mansaray31@student.edu,+23274348276,Kenema,Computing,Statistics,Year 1,Semester 1,2026-01-07,2025/2026,Paid,Pending
+ST1032,ADM20260032,Hina,Koroma,Female,2004-10-11,22,hina.koroma32@student.edu,+23276891254,Kenema,Mathematics,Statistics,Year 1,Semester 1,2026-03-08,2025/2026,Paid,Pending
+ST1033,ADM20260033,Umaru,Bangura,Female,2010-09-09,16,umaru.bangura33@student.edu,+23276799667,Makeni,Computing,Data Science,Year 2,Semester 1,2026-03-07,2025/2026,Paid,Pending
+ST1034,ADM20260034,Umaru,Sankoh,Male,2010-01-14,16,umaru.sankoh34@student.edu,+23277110622,Kenema,Data Science,Statistics,Year 3,Semester 2,2026-06-19,2025/2026,Paid,Pending
+ST1035,ADM20260035,Abdul,Koroma,Female,2008-07-30,18,abdul.koroma35@student.edu,+23277751158,Makeni,Mathematics,Computer Science,Year 1,Semester 2,2026-06-20,2025/2026,Unpaid,Complete
+ST1036,ADM20260036,Aminata,Cole,Female,2007-05-17,19,aminata.cole36@student.edu,+23271006810,Makeni,Computing,Computer Science,Year 2,Semester 2,2026-04-30,2025/2026,Unpaid,Pending
+ST1037,ADM20260037,Joseph,Sesay,Female,2009-09-24,17,joseph.sesay37@student.edu,+23273846949,Freetown,Computing,Statistics,Year 1,Semester 1,2026-06-22,2025/2026,Unpaid,Complete
+ST1038,ADM20260038,Samuel,Sesay,Male,2005-08-26,21,samuel.sesay38@student.edu,+23271775337,Bo,Computing,Data Science,Year 2,Semester 2,2026-06-11,2025/2026,Paid,Pending
+ST1039,ADM20260039,Francis,Conteh,Male,2006-09-26,20,francis.conteh39@student.edu,+23271093026,Freetown,Computing,Computer Science,Year 1,Semester 2,2026-01-13,2025/2026,Paid,Complete
+ST1040,ADM20260040,Francis,Kamara,Female,2009-03-18,17,francis.kamara40@student.edu,+23278425149,Kenema,Mathematics,Information Systems,Year 1,Semester 2,2026-04-26,2025/2026,Unpaid,Complete
+ST1041,ADM20260041,Hawa,Koroma,Female,2009-11-05,17,hawa.koroma41@student.edu,+23275013879,Makeni,Computing,data science,Year 3,Semester 2,2026-03-02,2025/2026,Unpaid,Pending
+ST1042,ADM20260042,Hina,Sankoh,Male,2004-11-26,22,hina.sankoh42@student.edu,+23273530518,Bo,Computing,Computer Science,Year 3,Semester 1,2026-01-17,2025/2026,Unpaid,Pending
+ST1043,ADM20260043,Hina,Sankoh,Female,2009-03-23,17,hina.sankoh43@student.edu,+23272044645,Bo,Computing,Information Systems,Year 3,Semester 1,2026-05-28,2025/2026,Unpaid,Pending
+ST1044,ADM20260044,Umaru,Turay,Female,2007-05-08,19,umaru.turay44@student.edu,+23278030010,Bo,Computing,Computer Science,Year 2,Semester 2,2026-05-05,2025/2026,Paid,Pending
+ST1045,ADM20260045,Hina,Conteh,Female,2005-11-07,21,hina.conteh45@student.edu,+23273141239,Freetown,Computing,Data Science,Year 1,Semester 2,2026-02-04,2025/2026,Unpaid,Complete
+ST1046,ADM20260046,Umaru,Koroma,Female,2008-04-01,18,umaru.koroma46@student.edu,+23274551070,Kenema,Computing,Statistics,Year 2,Semester 2,2026-04-18,2025/2026,Unpaid,Complete
+ST1047,ADM20260047,Francis,Mansaray,Male,2010-01-18,16,francis.mansaray47@student.edu,+23276871360,Bo,Mathematics,Data Science,Year 3,Semester 1,2026-01-08,2025/2026,Paid,Complete
+ST1048,ADM20260048,Hawa,Mansaray,Male,2005-09-16,21,hawa.mansaray48@student.edu,+23273117636,Kenema,Mathematics,Data Science,Year 3,Semester 1,2026-04-30,2025/2026,Unpaid,Pending
+ST1049,ADM20260049,Mary,Cole,Male,2010-10-23,16,mary.cole49@student.edu,+23273747534,Makeni,Data Science,Data Science,Year 2,Semester 2,2026-04-12,2025/2026,Paid,Complete
+ST1050,ADM20260050,Aminata,Sesay,Female,2005-02-21,21,aminata.sesay50@student.edu,+23273030966,Freetown,Computing,Information Systems,Year 3,Semester 2,2026-01-18,2025/2026,Unpaid,Complete
+ST1051,ADM20260051,Hawa,Conteh,Male,2009-06-30,17,hawa.conteh51@student.edu,+23278273315,Makeni,Mathematics,Information Systems,Year 3,Semester 1,2026-04-22,2025/2026,Paid,Pending
+ST1052,ADM20260052,Aminata,Sankoh,Female,2009-06-03,17,aminata.sankoh52@student.edu,+23278307727,Makeni,Computing,Computer Science,Year 1,Semester 2,2026-04-26,2025/2026,Paid,Pending
+ST1053,ADM20260053,Aminata,Cole,Female,2008-04-01,18,aminata.cole53@student.edu,+23271481506,Kenema,Computing,Computer Science,Year 2,Semester 1,2026-04-01,2025/2026,Unpaid,Pending
+ST1054,ADM20260054,Ibrahim,Cole,Male,2007-02-05,19,ibrahim.cole54@student.edu,+23279667566,Bo,Data Science,Computer Science,Year 3,Semester 2,2026-05-06,2025/2026,Paid,Pending
+ST1055,ADM20260055,Joseph,Kallon,Male,2009-01-09,17,joseph.kallon55@student.edu,+23272561176,Makeni,Data Science,Information Systems,Year 3,Semester 1,2026-03-20,2025/2026,Unpaid,Pending
+ST1056,ADM20260056,Abdul,Sankoh,Female,2007-11-09,19,abdul.sankoh56@student.edu,+23276549757,Makeni,Mathematics,Information Systems,Year 2,Semester 2,2026-03-06,2025/2026,Paid,Complete
+ST1057,ADM20260057,Mariama,Sesay,Male,2007-07-16,19,mariama.sesay57@student.edu,+23279990305,Bo,Data Science,Computer Science,Year 3,Semester 2,2026-03-12,2025/2026,Unpaid,Complete
+ST1058,ADM20260058,Hawa,Sesay,Male,2007-04-28,19,,+23277054579,Bo,Computing,Data Science,Year 3,Semester 1,2026-03-12,2025/2026,Paid,Complete
+ST1059,ADM20260059,Abdul,Koroma,Female,2005-06-01,21,abdul.koroma59@student.edu,+23272721135,Freetown,Mathematics,Statistics,Year 2,Semester 2,2026-04-23,2025/2026,Unpaid,Complete
+ST1060,ADM20260060,Umaru,Koroma,Male,2009-05-10,17,umaru.koroma60@student.edu,+23272096280,Kenema,Computing,Data Science,Year 3,Semester 1,2026-02-08,2025/2026,Paid,Pending
+ST1061,ADM20260061,John,Sesay,Female,2005-04-30,21,john.sesay61@student.edu,+23274786401,Kenema,Computing,Information Systems,Year 2,Semester 2,2026-03-20,2025/2026,Paid,Complete
+ST1062,ADM20260062,Samuel,Sesay,Female,2006-05-14,20,samuel.sesay62@student.edu,+23272362099,Bo,Data Science,Computer Science,Year 3,Semester 1,2026-02-10,2025/2026,Paid,Pending
+ST1063,ADM20260063,Francis,Cole,Female,2009-04-08,17,francis.cole63@student.edu,+23271547605,Bo,Computing,Statistics,Year 3,Semester 2,2026-01-19,2025/2026,Paid,Pending
+ST1064,ADM20260064,Samuel,Cole,Female,2006-03-21,20,samuel.cole64@student.edu,+23272925626,Bo,Mathematics,Computer Science,Year 2,Semester 1,2026-01-19,2025/2026,Paid,Complete
+ST1065,ADM20260065,Samuel,Koroma,Female,2010-09-03,16,samuel.koroma65@student.edu,+23278367772,Freetown,Computing,Statistics,Year 3,Semester 2,2026-03-11,2025/2026,Unpaid,Pending
+ST1066,ADM20260066,John,Cole,Female,2004-06-12,22,john.cole66@student.edu,+23276407658,Makeni,Data Science,Data Science,Year 1,Semester 1,2026-06-22,2025/2026,Unpaid,Complete
+ST1067,ADM20260067,Samuel,Kamara,Female,2009-04-11,17,samuel.kamara67@student.edu,+23275666692,Bo,Mathematics,Information Systems,Year 3,Semester 2,2026-01-24,2025/2026,Unpaid,Pending
+ST1068,ADM20260068,Kadiatu,Turay,Male,2007-08-08,19,kadiatu.turay68@student.edu,+23273698193,Makeni,Computing,Information Systems,Year 2,Semester 2,2026-05-21,2025/2026,Paid,Pending
+ST1069,ADM20260069,John,Turay,Female,2006-10-30,20,john.turay69@student.edu,+23272944841,Kenema,Mathematics,Data Science,Year 3,Semester 2,2026-04-16,2025/2026,Paid,Complete
+ST1070,ADM20260070,Abdul,Turay,Female,2009-08-03,17,abdul.turay70@student.edu,+23271865901,Bo,Computing,Computer Science,Year 2,Semester 2,2026-06-28,2025/2026,Unpaid,Complete
+ST1071,ADM20260071,Umaru,Cole,Male,2006-09-07,20,umaru.cole71@student.edu,+23276213522,Freetown,Mathematics,Information Systems,Year 1,Semester 1,2026-01-30,2025/2026,Unpaid,Complete
+ST1072,ADM20260072,Joseph,Kamara,Female,2009-08-03,17,joseph.kamara72@student.edu,+23279537455,Makeni,Computing,Information Systems,Year 2,Semester 1,2026-04-27,2025/2026,Paid,Pending
+ST1073,ADM20260073,Fatmata,Cole,Male,2009-09-12,17,fatmata.cole73@student.edu,+23272171218,Makeni,Computing,Statistics,Year 3,Semester 2,2026-01-01,2025/2026,Unpaid,Pending
+ST1074,ADM20260074,Hawa,Cole,Female,2010-07-03,16,hawa.cole74@student.edu,+23273493017,Kenema,Mathematics,Information Systems,Year 2,Semester 2,2026-05-22,2025/2026,Unpaid,Pending
+ST1075,ADM20260075,Musa,Turay,Male,2006-02-11,20,musa.turay75@student.edu,+23277425184,Bo,Computing,Data Science,Year 2,Semester 2,2026-06-30,2025/2026,Unpaid,Pending
+ST1076,ADM20260076,Joseph,Kamara,Male,2009-07-21,17,joseph.kamara76@student.edu,+23273118060,Makeni,Data Science,Information Systems,Year 1,Semester 2,2026-01-04,2025/2026,Paid,Pending
+ST1077,ADM20260077,Hawa,Kamara,Female,2004-11-02,22,hawa.kamara77@student.edu,+23275446344,Makeni,Mathematics,Information Systems,Year 3,Semester 1,2026-03-26,2025/2026,Unpaid,Pending
+ST1078,ADM20260078,Joseph,Kallon,Male,2010-01-25,16,joseph.kallon78@student.edu,+23272147909,Bo,Mathematics,Statistics,Year 1,Semester 1,2026-04-22,2025/2026,Paid,Complete
+ST1079,ADM20260079,Francis,Kamara,Male,2007-05-11,19,francis.kamara79@student.edu,+23271771600,Makeni,Data Science,Statistics,Year 2,Semester 2,2026-04-21,2025/2026,Paid,Complete
+ST1080,ADM20260080,Abdul,Conteh,Male,2010-05-07,16,abdul.conteh80@student.edu,+23273851852,Bo,Data Science,Information Systems,Year 3,Semester 1,2026-05-08,2025/2026,Paid,Complete
+ST1081,ADM20260081,Francis,Koroma,Female,2009-02-25,17,francis.koroma81@student.edu,+23271157662,Kenema,Computing,Computer Science,Year 1,Semester 2,2026-03-30,2025/2026,Unpaid,Pending
+ST1082,ADM20260082,Mariama,Koroma,Female,2009-02-14,17,mariama.koroma82@student.edu,+23274342306,Kenema,Computing,Data Science,Year 1,Semester 2,2026-05-27,2025/2026,Unpaid,Pending
+ST1083,ADM20260083,Mariama,Koroma,Female,2004-03-30,22,mariama.koroma83@student.edu,+23275605016,Freetown,Mathematics,Data Science,Year 3,Semester 2,2026-03-15,2025/2026,Paid,Pending
+ST1084,ADM20260084,Fatmata,Sesay,Male,2006-10-23,20,fatmata.sesay84@student.edu,+23272630140,Freetown,Computing,Information Systems,Year 1,Semester 2,2026-02-03,2025/2026,Paid,Pending
+ST1085,ADM20260085,Hina,Conteh,Male,2005-12-20,21,hina.conteh85@student.edu,+23273217273,Makeni,Mathematics,Statistics,Year 1,Semester 2,2026-05-04,2025/2026,Unpaid,Pending
+ST1086,ADM20260086,Samuel,Bangura,Male,2009-04-02,17,samuel.bangura86@student.edu,+23273361510,Bo,Mathematics,Information Systems,Year 3,Semester 2,2026-01-24,2025/2026,Unpaid,Complete
+ST1087,ADM20260087,Ibrahim,Sankoh,Female,2005-05-21,21,ibrahim.sankoh87@student.edu,+23277183841,Makeni,Mathematics,Information Systems,Year 3,Semester 2,2026-01-28,2025/2026,Paid,Pending
+ST1088,ADM20260088,Umaru,Cole,Female,2010-04-18,16,umaru.cole88@student.edu,+23274713925,Freetown,Mathematics,Information Systems,Year 3,Semester 2,2026-06-16,2025/2026,Unpaid,Complete
+ST1089,ADM20260089,Mary,Mansaray,Female,2004-06-01,22,mary.mansaray89@student.edu,+23279264869,Freetown,Data Science,Computer Science,Year 3,Semester 1,2026-04-10,2025/2026,Unpaid,Pending
+ST1090,ADM20260090,Joseph,Sankoh,Male,2008-09-12,18,joseph.sankoh90@student.edu,+23277960607,Freetown,Computing,Information Systems,Year 2,Semester 1,2026-06-26,2025/2026,Unpaid,Complete
+ST1091,ADM20260091,Francis,Kallon,Female,2006-08-25,20,francis.kallon91@student.edu,+23272666893,Makeni,Mathematics,Statistics,Year 1,Semester 2,2026-03-12,2025/2026,Paid,Complete
+ST1092,ADM20260092,Hawa,Kallon,Male,2005-01-10,21,hawa.kallon92@student.edu,+23271358318,Freetown,Computing,Computer Science,Year 1,Semester 1,2026-01-18,2025/2026,Paid,Complete
+ST1093,ADM20260093,Hawa,Sesay,Male,2007-09-07,19,hawa.sesay93@student.edu,+23271047572,Makeni,Data Science,Computer Science,Year 3,Semester 2,2026-02-14,2025/2026,Paid,Complete
+ST1094,ADM20260094,Mary,Mansaray,Male,2008-01-07,18,mary.mansaray94@student.edu,+23276431983,Freetown,Data Science,Statistics,Year 1,Semester 1,2026-04-18,2025/2026,Paid,Complete
+ST1095,ADM20260095,Francis,Kallon,Male,2008-01-22,18,francis.kallon95@student.edu,+23278583392,Bo,Mathematics,Data Science,Year 3,Semester 2,2026-04-28,2025/2026,Paid,Complete
+ST1096,ADM20260096,Francis,Conteh,Male,2008-10-12,18,francis.conteh96@student.edu,+23279225346,Kenema,Data Science,Data Science,Year 2,Semester 1,2026-01-17,2025/2026,Paid,Pending
+ST1097,ADM20260097,Aminata,Cole,Female,2010-02-24,16,aminata.cole97@student.edu,+23277390515,Makeni,Computing,Information Systems,Year 1,Semester 1,2026-06-17,2025/2026,Paid,Pending
+ST1098,ADM20260098,Francis,Sesay,Female,2008-08-21,18,francis.sesay98@student.edu,+23278608449,Kenema,Computing,Data Science,Year 2,Semester 2,2026-03-22,2025/2026,Unpaid,Pending
+ST1099,ADM20260099,Mary,Kallon,Male,2004-10-01,22,mary.kallon99@student.edu,+23272432176,Freetown,Computing,Data Science,Year 3,Semester 2,2026-02-03,2025/2026,Paid,Pending
+ST1100,ADM20260100,Joseph,Bangura,Female,2008-08-09,18,joseph.bangura100@student.edu,+23278095702,Freetown,Computing,Statistics,Year 2,Semester 1,2026-05-28,2025/2026,Paid,Complete
+ST1101,ADM20260101,Joseph,Kallon,Male,2006-07-07,20,joseph.kallon101@student.edu,+23276873938,Makeni,Data Science,Statistics,Year 3,Semester 1,2026-04-20,2025/2026,Paid,Pending
+ST1102,ADM20260102,Umaru,Kamara,Female,2007-01-24,19,umaru.kamara102@student.edu,+23276701311,Makeni,Data Science,Computer Science,Year 1,Semester 2,2026-01-18,2025/2026,Paid,Complete
+ST1103,ADM20260103,John,Sankoh,Female,2006-05-31,20,john.sankoh103@student.edu,+23278043620,Kenema,Computing,Computer Science,Year 2,Semester 2,2026-03-25,2025/2026,Paid,Complete
+ST1104,ADM20260104,Mary,Kamara,Male,2004-07-22,22,mary.kamara104@student.edu,+23275565128,Kenema,Mathematics,Information Systems,Year 2,Semester 2,2026-04-17,2025/2026,Unpaid,Complete
+ST1105,ADM20260105,Samuel,Sankoh,Female,2005-04-11,21,samuel.sankoh105@student.edu,+23278212753,Freetown,Computing,Information Systems,Year 3,Semester 2,2026-01-12,2025/2026,Paid,Pending
+ST1106,ADM20260106,Aminata,Mansaray,Male,2004-02-01,22,aminata.mansaray106@student.edu,+23276056977,Bo,Data Science,Statistics,Year 2,Semester 2,2026-01-31,2025/2026,Paid,Pending
+ST1107,ADM20260107,Mariama,Conteh,Male,2005-12-20,21,mariama.conteh107@student.edu,+23277378822,Bo,Mathematics,Statistics,Year 1,Semester 2,2026-01-11,2025/2026,Unpaid,Complete
+ST1108,ADM20260108,Francis,Bangura,Female,2007-07-06,19,francis.bangura108@student.edu,+23277785090,Kenema,Computing,Data Science,Year 2,Semester 1,2026-03-25,2025/2026,Paid,Pending
+ST1109,ADM20260109,Hawa,Turay,Female,2004-12-26,22,hawa.turay109@student.edu,+23272776088,Bo,Computing,Information Systems,Year 3,Semester 1,2026-04-12,2025/2026,Unpaid,Pending
+ST1110,ADM20260110,Fatmata,Turay,Male,2005-11-19,21,fatmata.turay110@student.edu,+23279564488,Freetown,Mathematics,Computer Science,Year 2,Semester 2,2026-06-15,2025/2026,Paid,Complete
+ST1111,ADM20260111,John,Kamara,Male,2006-11-14,20,john.kamara111@student.edu,+23273910830,Bo,Mathematics,Data Science,Year 1,Semester 2,2026-04-29,2025/2026,Unpaid,Pending
+ST1112,ADM20260112,Hawa,Turay,Female,2005-09-10,21,hawa.turay112@student.edu,+23272145653,Kenema,Computing,Statistics,Year 2,Semester 1,2026-04-01,2025/2026,Paid,Pending
+ST1113,ADM20260113,Francis,Kallon,Male,2004-06-03,22,francis.kallon113@student.edu,+23277186390,Makeni,Data Science,Data Science,Year 3,Semester 2,2026-04-29,2025/2026,Paid,Pending
+ST1114,ADM20260114,Musa,Cole,Female,2006-02-10,20,musa.cole114@student.edu,+23278979730,Bo,Data Science,Information Systems,Year 1,Semester 2,2026-01-22,2025/2026,Paid,Complete
+ST1115,ADM20260115,Fatmata,Kallon,Male,2008-12-04,18,fatmata.kallon115@student.edu,+23277105194,Makeni,Computing,Information Systems,Year 2,Semester 2,2026-06-23,2025/2026,Paid,Pending
+ST1116,ADM20260116,John,Turay,Female,2005-01-22,21,john.turay116@student.edu,+23275767195,Makeni,Mathematics,Computer Science,Year 2,Semester 1,2026-05-30,2025/2026,Paid,Pending
+ST1117,ADM20260117,Ibrahim,Conteh,Male,2005-06-12,21,ibrahim.conteh117@student.edu,+23276193922,Kenema,Mathematics,Statistics,Year 1,Semester 1,2026-06-15,2025/2026,Unpaid,Pending
+ST1118,ADM20260118,Umaru,Turay,Male,2007-06-19,19,umaru.turay118@student.edu,+23274593556,Makeni,Computing,Computer Science,Year 1,Semester 1,2026-02-09,2025/2026,Paid,Pending
+ST1119,ADM20260119,Hawa,Bangura,Male,2009-09-10,17,hawa.bangura119@student.edu,+23276649968,Bo,Mathematics,Information Systems,Year 1,Semester 1,2026-02-16,2025/2026,Paid,Pending
+ST1120,ADM20260120,Umaru,Conteh,Male,2008-02-01,18,umaru.conteh120@student.edu,+23278452417,Makeni,Mathematics,Information Systems,Year 1,Semester 1,2026-03-21,2025/2026,Unpaid,Complete
+ST1121,ADM20260121,Hina,Cole,Female,2008-12-09,18,hina.cole121@student.edu,+23275727345,Kenema,Mathematics,Information Systems,Year 1,Semester 1,2026-06-04,2025/2026,Paid,Pending
+ST1122,ADM20260122,Umaru,Kallon,Male,2008-02-29,18,umaru.kallon122@student.edu,+23279655523,Freetown,Computing,Data Science,Year 1,Semester 2,2026-04-26,2025/2026,Paid,Pending
+ST1123,ADM20260123,John,Sesay,Female,2009-01-21,17,john.sesay123@student.edu,+23271447451,Kenema,Data Science,Information Systems,Year 3,Semester 2,2026-03-02,2025/2026,Unpaid,Complete
+ST1124,ADM20260124,Hina,Sesay,Female,2004-04-25,22,hina.sesay124@student.edu,+23272662338,Makeni,Data Science,Computer Science,Year 1,Semester 2,2026-05-01,2025/2026,Paid,Pending
+ST1125,ADM20260125,Francis,Cole,Male,2004-01-22,22,francis.cole125@student.edu,+23271318832,Makeni,Data Science,Computer Science,Year 3,Semester 2,2026-01-29,2025/2026,Unpaid,Complete
+ST1126,ADM20260126,Ibrahim,Bangura,Male,2004-07-14,22,ibrahim.bangura126@student.edu,+23278043503,Kenema,Data Science,Data Science,Year 2,Semester 1,2026-06-11,2025/2026,Paid,Complete
+ST1127,ADM20260127,Ibrahim,Conteh,Female,2004-01-07,22,ibrahim.conteh127@student.edu,+23275035998,Kenema,Data Science,Data Science,Year 3,Semester 2,2026-01-18,2025/2026,Paid,Pending
+ST1128,ADM20260128,Hawa,Kallon,Female,2004-06-27,22,hawa.kallon128@student.edu,+23277262974,Makeni,Mathematics,Data Science,Year 2,Semester 1,2026-03-30,2025/2026,Paid,Complete
+ST1129,ADM20260129,Samuel,Cole,Male,2007-09-23,19,samuel.cole129@student.edu,+23271743829,Makeni,Mathematics,Statistics,Year 3,Semester 1,2026-06-25,2025/2026,Unpaid,Pending
+ST1130,ADM20260130,Joseph,Kamara,Male,2005-07-06,21,joseph.kamara130@student.edu,+23278678589,Freetown,Computing,Computer Science,Year 1,Semester 1,2026-01-11,2025/2026,Unpaid,Pending
+ST1131,ADM20260131,Abdul,Conteh,Female,2010-02-02,16,abdul.conteh131@student.edu,+23275249899,Freetown,Mathematics,Computer Science,Year 2,Semester 2,2026-01-13,2025/2026,Unpaid,Pending
+ST1132,ADM20260132,John,Turay,Female,2008-11-24,18,john.turay132@student.edu,+23278377556,Kenema,Computing,Computer Science,Year 2,Semester 2,2026-04-05,2025/2026,Unpaid,Complete
+ST1133,ADM20260133,Mariama,Conteh,Female,2004-11-19,22,mariama.conteh133@student.edu,+23274027557,Makeni,Computing,Data Science,Year 1,Semester 2,2026-06-19,2025/2026,Unpaid,Pending
+ST1134,ADM20260134,Francis,Cole,Male,2008-10-11,18,francis.cole134@student.edu,+23278447546,Makeni,Computing,Data Science,Year 3,Semester 2,2026-06-07,2025/2026,Unpaid,Pending
+ST1135,ADM20260135,Joseph,Mansaray,Female,2004-11-03,22,joseph.mansaray135@student.edu,+23277095349,Bo,Data Science,Computer Science,Year 3,Semester 2,2026-01-09,2025/2026,Paid,Complete
+ST1136,ADM20260136,Fatmata,Turay,Female,2008-01-23,18,fatmata.turay136@student.edu,+23271543335,Bo,Mathematics,Information Systems,Year 2,Semester 2,2026-04-24,2025/2026,Paid,Complete
+ST1137,ADM20260137,Abdul,Turay,Female,2008-06-18,18,abdul.turay137@student.edu,+23275675638,Bo,Data Science,Data Science,Year 3,Semester 1,2026-05-08,2025/2026,Unpaid,Complete
+ST1138,ADM20260138,Ibrahim,Koroma,Male,2009-01-01,17,ibrahim.koroma138@student.edu,+23275791184,Kenema,Data Science,Data Science,Year 1,Semester 1,2026-04-26,2025/2026,Paid,Pending
+ST1139,ADM20260139,John,Turay,Male,2007-11-24,19,john.turay139@student.edu,+23275871470,Makeni,Data Science,Computer Science,Year 2,Semester 1,2026-02-01,2025/2026,Paid,Complete
+ST1140,ADM20260140,Fatmata,Kallon,Female,2004-04-17,22,fatmata.kallon140@student.edu,+23277189302,Kenema,Mathematics,Computer Science,Year 3,Semester 1,2026-01-17,2025/2026,Unpaid,Pending
+ST1141,ADM20260141,Mariama,Kallon,Female,2009-11-23,17,mariama.kallon141@student.edu,+23277869154,Freetown,Data Science,Statistics,Year 3,Semester 1,2026-04-26,2025/2026,Unpaid,Pending
+ST1142,ADM20260142,Mary,Sankoh,Male,2010-08-04,16,mary.sankoh142@student.edu,+23273164813,Kenema,Mathematics,Data Science,Year 1,Semester 1,2026-03-19,2025/2026,Paid,Complete
+ST1143,ADM20260143,Hina,Sesay,Female,2007-11-18,19,hina.sesay143@student.edu,+23272323049,Makeni,Data Science,Statistics,Year 1,Semester 2,2026-06-07,2025/2026,Paid,Complete
+ST1144,ADM20260144,Aminata,Cole,Male,2005-09-23,21,aminata.cole144@student.edu,+23276664316,Freetown,Data Science,Data Science,Year 1,Semester 2,2026-06-16,2025/2026,Paid,Pending
+ST1145,ADM20260145,Aminata,Mansaray,Female,2009-08-01,17,aminata.mansaray145@student.edu,+23276068298,Kenema,Data Science,Information Systems,Year 2,Semester 2,2026-01-19,2025/2026,Paid,Complete
+ST1146,ADM20260146,Francis,Conteh,Female,2009-06-06,17,francis.conteh146@student.edu,+23274422938,Makeni,Mathematics,Computer Science,Year 2,Semester 2,2026-03-30,2025/2026,Unpaid,Complete
+ST1147,ADM20260147,Samuel,Turay,Male,2009-10-10,17,samuel.turay147@student.edu,+23276353876,Bo,Computing,Data Science,Year 2,Semester 2,2026-03-05,2025/2026,Paid,Complete
+ST1148,ADM20260148,Umaru,Koroma,Female,2008-04-22,18,umaru.koroma148@student.edu,+23275165284,Bo,Computing,Statistics,Year 1,Semester 1,2026-05-08,2025/2026,Unpaid,Pending
+ST1149,ADM20260149,Musa,Koroma,Male,2009-07-30,17,musa.koroma149@student.edu,+23272510773,Kenema,Mathematics,Information Systems,Year 1,Semester 1,2026-05-30,2025/2026,Unpaid,Complete
+ST1150,ADM20260150,Umaru,Koroma,Female,2009-07-20,17,umaru.koroma150@student.edu,+23275794062,Freetown,Data Science,Information Systems,Year 1,Semester 2,2026-04-04,2025/2026,Unpaid,Pending
+ST1151,ADM20260151,Umaru,Conteh,Male,2004-07-28,22,umaru.conteh151@student.edu,+23277082139,Makeni,Data Science,Information Systems,Year 3,Semester 2,2026-05-21,2025/2026,Unpaid,Complete
+ST1152,ADM20260152,Mary,Bangura,Female,2008-06-01,18,mary.bangura152@student.edu,+23276688907,Makeni,Data Science,Computer Science,Year 3,Semester 2,2026-05-09,2025/2026,Paid,Complete
+ST1153,ADM20260153,Umaru,Kamara,Female,2007-09-26,19,umaru.kamara153@student.edu,+23279712957,Kenema,Data Science,Computer Science,Year 2,Semester 2,2026-02-11,2025/2026,Unpaid,Pending
+ST1154,ADM20260154,Aminata,Turay,Female,2009-09-08,17,aminata.turay154@student.edu,+23276029651,Kenema,Data Science,Statistics,Year 2,Semester 1,2026-04-17,2025/2026,Unpaid,Complete
+ST1155,ADM20260155,Aminata,Kallon,Male,2006-12-23,20,aminata.kallon155@student.edu,+23271861596,Kenema,Data Science,Information Systems,Year 1,Semester 1,2026-01-09,2025/2026,Paid,Complete
+ST1156,ADM20260156,Umaru,Kallon,Female,2007-07-08,19,umaru.kallon156@student.edu,+23273540594,Kenema,Mathematics,Computer Science,Year 2,Semester 2,2026-01-16,2025/2026,Paid,Complete
+ST1157,ADM20260157,Abdul,Turay,Female,2009-05-13,17,abdul.turay157@student.edu,+23276263895,Bo,Computing,Statistics,Year 3,Semester 2,2026-06-23,2025/2026,Unpaid,Pending
+ST1158,ADM20260158,Fatmata,Sesay,Female,2007-02-16,19,fatmata.sesay158@student.edu,+23274772642,Makeni,Computing,Computer Science,Year 3,Semester 2,2026-03-23,2025/2026,Unpaid,Pending
+ST1159,ADM20260159,Abdul,Koroma,Male,2007-03-24,19,abdul.koroma159@student.edu,+23277370211,Kenema,Computing,Computer Science,Year 2,Semester 1,2026-03-15,2025/2026,Paid,Pending
+ST1160,ADM20260160,Musa,Kallon,Female,2006-11-16,20,musa.kallon160@student.edu,+23274590102,Bo,Mathematics,Statistics,Year 3,Semester 2,2026-02-05,2025/2026,Paid,Complete
+ST1161,ADM20260161,Fatmata,Mansaray,Male,2009-12-15,17,fatmata.mansaray161@student.edu,+23274906349,Freetown,Data Science,Information Systems,Year 2,Semester 2,2026-01-26,2025/2026,Paid,Complete
+ST1162,ADM20260162,Abdul,Kamara,Female,2008-07-24,18,abdul.kamara162@student.edu,+23279010256,Bo,Computing,Statistics,Year 2,Semester 1,2026-01-23,2025/2026,Paid,Complete
+ST1163,ADM20260163,Musa,Kamara,Male,2008-09-07,18,musa.kamara163@student.edu,+23271609681,Kenema,Computing,Computer Science,Year 3,Semester 2,2026-01-10,2025/2026,Paid,Pending
+ST1164,ADM20260164,Aminata,Cole,Female,2005-03-15,21,aminata.cole164@student.edu,+23275774152,Kenema,Mathematics,Information Systems,Year 1,Semester 2,2026-03-11,2025/2026,Paid,Complete
+ST1165,ADM20260165,Hina,Kamara,Female,2009-02-22,17,hina.kamara165@student.edu,+23274123902,Freetown,Mathematics,Statistics,Year 2,Semester 1,2026-02-14,2025/2026,Unpaid,Pending
+ST1166,ADM20260166,Abdul,Turay,Female,2004-12-21,22,abdul.turay166@student.edu,+23272600296,Bo,Data Science,Information Systems,Year 2,Semester 1,2026-01-02,2025/2026,Unpaid,Pending
+ST1167,ADM20260167,Fatmata,Kallon,Female,2006-12-29,20,fatmata.kallon167@student.edu,+23276065810,Freetown,Computing,Statistics,Year 3,Semester 1,2026-01-16,2025/2026,Paid,Pending
+ST1168,ADM20260168,Ibrahim,Kamara,Female,2008-07-18,18,ibrahim.kamara168@student.edu,+23272969909,Makeni,Computing,Computer Science,Year 1,Semester 1,2026-05-03,2025/2026,Paid,Pending
+ST1169,ADM20260169,Mariama,Cole,Female,2008-03-10,18,mariama.cole169@student.edu,+23278899184,Bo,Data Science,Data Science,Year 3,Semester 2,2026-05-16,2025/2026,Unpaid,Complete
+ST1170,ADM20260170,Musa,Cole,Male,2005-04-04,21,musa.cole170@student.edu,+23279480665,Bo,Mathematics,Computer Science,Year 1,Semester 2,2026-05-14,2025/2026,Unpaid,Complete
+ST1171,ADM20260171,Joseph,Sesay,Female,2010-07-16,16,joseph.sesay171@student.edu,+23272525747,Kenema,Data Science,Information Systems,Year 1,Semester 2,2026-04-27,2025/2026,Paid,Pending
+ST1172,ADM20260172,Joseph,Koroma,Female,2004-03-30,22,joseph.koroma172@student.edu,+23275269083,Freetown,Mathematics,Computer Science,Year 3,Semester 1,2026-01-12,2025/2026,Unpaid,Pending
+ST1173,ADM20260173,Mariama,Bangura,Male,2010-01-25,16,mariama.bangura173@student.edu,+23272157949,Kenema,Data Science,Statistics,Year 2,Semester 1,2026-02-04,2025/2026,Unpaid,Pending
+ST1174,ADM20260174,Musa,Conteh,Female,2009-01-11,17,musa.conteh174@student.edu,+23277302286,Freetown,Mathematics,Computer Science,Year 3,Semester 2,2026-01-31,2025/2026,Paid,Pending
+ST1175,ADM20260175,Abdul,Kamara,Male,2006-07-01,20,abdul.kamara175@student.edu,+23271381435,Makeni,Computing,Information Systems,Year 3,Semester 2,2026-02-28,2025/2026,Paid,Pending
+ST1176,ADM20260176,Hina,Kamara,Male,2007-02-03,19,hina.kamara176@student.edu,+23272893218,Freetown,Mathematics,Information Systems,Year 3,Semester 1,2026-03-03,2025/2026,Paid,Complete
+ST1177,ADM20260177,John,Cole,Female,2004-05-17,22,john.cole177@student.edu,+23271816653,Bo,Mathematics,Data Science,Year 2,Semester 2,2026-03-01,2025/2026,Paid,Complete
+ST1178,ADM20260178,Mary,Sankoh,Male,2007-03-30,19,mary.sankoh178@student.edu,+23276350316,Makeni,Data Science,Statistics,Year 1,Semester 1,2026-04-16,2025/2026,Unpaid,Pending
+ST1179,ADM20260179,Umaru,Sankoh,Male,2010-08-20,16,umaru.sankoh179@student.edu,+23278167236,Kenema,Data Science,Statistics,Year 3,Semester 2,2026-05-15,2025/2026,Unpaid,Pending
+ST1180,ADM20260180,Kadiatu,Kamara,Female,2007-05-13,19,kadiatu.kamara180@student.edu,+23274084977,Kenema,Data Science,Computer Science,Year 2,Semester 1,2026-04-29,2025/2026,Paid,Pending
+ST1181,ADM20260181,Kadiatu,Sankoh,Male,2009-12-10,17,kadiatu.sankoh181@student.edu,+23277516590,Bo,Computing,Computer Science,Year 2,Semester 1,2026-04-26,2025/2026,Unpaid,Complete
+ST1182,ADM20260182,Abdul,Sesay,Female,2004-07-30,22,abdul.sesay182@student.edu,+23277327828,Freetown,Data Science,Computer Science,Year 3,Semester 1,2026-05-03,2025/2026,Paid,Pending
+ST1183,ADM20260183,Ibrahim,Mansaray,Male,2006-05-17,20,ibrahim.mansaray183@student.edu,+23272968239,Kenema,Data Science,Computer Science,Year 2,Semester 1,2026-05-22,2025/2026,Unpaid,Pending
+ST1184,ADM20260184,Kadiatu,Kallon,Female,2009-12-25,17,kadiatu.kallon184@student.edu,+23276174467,Makeni,Computing,Information Systems,Year 2,Semester 1,2026-05-01,2025/2026,Unpaid,Complete
+ST1185,ADM20260185,Hina,Turay,Male,2008-08-22,18,hina.turay185@student.edu,+23274712363,Bo,Data Science,Statistics,Year 3,Semester 2,2026-03-17,2025/2026,Paid,Complete
+ST1186,ADM20260186,Hina,Sesay,Male,2008-04-04,18,hina.sesay186@student.edu,+23279376888,Makeni,Computing,Information Systems,Year 3,Semester 2,2026-04-28,2025/2026,Paid,Pending
+ST1187,ADM20260187,Mary,Kamara,Female,2010-02-16,16,mary.kamara187@student.edu,+23274087809,Freetown,Mathematics,Data Science,Year 1,Semester 1,2026-01-02,2025/2026,Unpaid,Complete
+ST1188,ADM20260188,Hawa,Sesay,Male,2004-10-05,22,hawa.sesay188@student.edu,+23271153368,Bo,Mathematics,Information Systems,Year 2,Semester 1,2026-06-08,2025/2026,Unpaid,Pending
+ST1189,ADM20260189,Umaru,Mansaray,Female,2009-12-19,17,umaru.mansaray189@student.edu,+23271198826,Freetown,Mathematics,Statistics,Year 3,Semester 2,2026-01-05,2025/2026,Unpaid,Complete
+ST1190,ADM20260190,John,Bangura,Male,2009-11-17,17,john.bangura190@student.edu,+23275042786,Bo,Mathematics,Statistics,Year 2,Semester 2,2026-04-12,2025/2026,Paid,Pending
+ST1191,ADM20260191,Kadiatu,Kallon,Male,2010-05-03,16,kadiatu.kallon191@student.edu,+23274789255,Makeni,Mathematics,Data Science,Year 3,Semester 1,2026-01-24,2025/2026,Unpaid,Pending
+ST1192,ADM20260192,Kadiatu,Sankoh,Male,2009-05-03,17,kadiatu.sankoh192@student.edu,+23271158547,Bo,Data Science,Information Systems,Year 2,Semester 2,2026-05-25,2025/2026,Paid,Complete
+ST1193,ADM20260193,Fatmata,Sesay,Female,2010-05-10,16,fatmata.sesay193@student.edu,+23275548220,Freetown,Data Science,Statistics,Year 3,Semester 1,2026-02-15,2025/2026,Unpaid,Complete
+ST1194,ADM20260194,Fatmata,Cole,Female,2005-08-13,21,fatmata.cole194@student.edu,+23272290796,Makeni,Data Science,Computer Science,Year 3,Semester 2,2026-06-23,2025/2026,Unpaid,Pending
+ST1195,ADM20260195,Samuel,Kamara,Female,2004-11-17,22,samuel.kamara195@student.edu,+23271900876,Freetown,Computing,Computer Science,Year 1,Semester 2,2026-06-04,2025/2026,Unpaid,Pending
+ST1196,ADM20260196,Umaru,Koroma,Female,2009-01-19,17,umaru.koroma196@student.edu,+23274827527,Makeni,Mathematics,Information Systems,Year 2,Semester 1,2026-06-24,2025/2026,Unpaid,Complete
+ST1197,ADM20260197,Samuel,Cole,Male,2007-04-24,19,samuel.cole197@student.edu,+23272233237,Freetown,Computing,Computer Science,Year 2,Semester 1,2026-04-10,2025/2026,Unpaid,Pending
+ST1198,ADM20260198,John,Bangura,Female,2004-01-22,22,john.bangura198@student.edu,+23278461429,Makeni,Computing,Data Science,Year 1,Semester 1,2026-02-17,2025/2026,Unpaid,Pending
+ST1199,ADM20260199,Abdul,Sankoh,Female,2009-09-29,17,abdul.sankoh199@student.edu,+23272732967,Freetown,Data Science,Statistics,Year 3,Semester 1,2026-06-02,2025/2026,Unpaid,Pending
+ST1200,ADM20260200,Umaru,Koroma,Female,2008-08-21,18,umaru.koroma200@student.edu,+23272421022,Bo,Mathematics,Computer Science,Year 3,Semester 2,2026-02-13,2025/2026,Paid,Pending
+ST1026,ADM20260026,Musa,Kamara,Male,2006-12-19,20,musa.kamara26@student.edu,+23272795765,Bo,Computing,Statistics,Year 3,Semester 1,2026-03-29,2025/2026,Paid,Pending
